@@ -2,7 +2,7 @@
 // @version 1.0.0
 // @author juliang
 // @description 吉吉资源采集站（caiji.jjzyapi.com）OmniBox 采集源：首页 / 分类 / 搜索 / 详情 / 播放
-// @downloadURL https://raw.githubusercontent.com/Silent1566/OmniBox-Spider/main/影视/采集/吉吉资源.js
+// @downloadURL https://raw.githubusercontent.com/wflijunnan/Omnibox/main/吉吉资源.js
 // @indexs 1
 // @dependencies axios
 

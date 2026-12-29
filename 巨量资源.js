@@ -2,7 +2,7 @@
 // @version 1.0.0
 // @author juliang
 // @description 巨量资源采集站（api.juliang.live）OmniBox 采集源：首页 / 分类 / 搜索 / 详情 / 播放
-// @downloadURL https://raw.githubusercontent.com/Silent1566/OmniBox-Spider/main/影视/采集/巨量资源.js
+// @downloadURL https://raw.githubusercontent.com/wflijunnan/Omnibox/main/巨量资源.js
 // @indexs 1
 // @dependencies axios
 
