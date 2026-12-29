@@ -1,5 +1,5 @@
 // @name 吉吉资源
-// @version 1.0.0
+// @version 1.0.1
 // @author juliang
 // @description 吉吉资源采集站（caiji.jjzyapi.com）OmniBox 采集源：首页 / 分类 / 搜索 / 详情 / 播放
 // @downloadURL https://raw.githubusercontent.com/wflijunnan/Omnibox/main/吉吉资源.js

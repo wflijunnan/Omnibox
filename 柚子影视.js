@@ -1,5 +1,5 @@
 // @name 柚子影视
-// @version 1.0.0
+// @version 1.0.1
 // @downloadURL https://raw.githubusercontent.com/wflijunnan/Omnibox/main/柚子影视.js
 
 /**

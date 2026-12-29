@@ -1,5 +1,5 @@
 // @name 咕噜影视
-// @version 1.0.0
+// @version 1.0.1
 // @downloadURL https://raw.githubusercontent.com/wflijunnan/Omnibox/main/咕噜影视.js
 
 /**

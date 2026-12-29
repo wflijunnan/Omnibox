@@ -1,5 +1,5 @@
 // @name 粉猪影视
-// @version 1.0.0
+// @version 1.0.1
 // @downloadURL https://raw.githubusercontent.com/wflijunnan/Omnibox/main/粉猪影视.js
 
 /**

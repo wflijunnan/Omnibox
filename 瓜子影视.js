@@ -1,5 +1,5 @@
 // @name 瓜子影视
-// @version 3.3.0
+// @version 3.3.1
 // @downloadURL https://raw.githubusercontent.com/wflijunnan/Omnibox/main/瓜子影视.js
 
 /**

@@ -1,5 +1,5 @@
 // @name 巨量资源
-// @version 1.0.0
+// @version 1.0.1
 // @author juliang
 // @description 巨量资源采集站（api.juliang.live）OmniBox 采集源：首页 / 分类 / 搜索 / 详情 / 播放
 // @downloadURL https://raw.githubusercontent.com/wflijunnan/Omnibox/main/巨量资源.js
