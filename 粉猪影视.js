@@ -1,7 +1,6 @@
 // @name 粉猪影视
 // @version 1.0.0
 // @downloadURL https://raw.githubusercontent.com/wflijunnan/Omnibox/main/粉猪影视.js
-// @indexs 1
 
 /**
  * 粉猪影视（粉猪|秒播）—— OmniBox JS 源

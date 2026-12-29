@@ -1,7 +1,6 @@
 // @name 苹果影视
 // @version 1.0.0
 // @downloadURL https://raw.githubusercontent.com/wflijunnan/Omnibox/main/苹果影视.js
-// @indexs 1
 
 /**
  * 苹果影视（苹果|秒播）—— OmniBox JS 源

@@ -1,7 +1,6 @@
 // @name 太奇影视
 // @version 1.0.0
 // @downloadURL https://raw.githubusercontent.com/wflijunnan/Omnibox/main/太奇影视.js
-// @indexs 1
 
 /**
  * 太奇影视（太奇|秒播）—— OmniBox JS 源

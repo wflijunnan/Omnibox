@@ -1,7 +1,6 @@
 // @name 文采影视
 // @version 1.0.0
 // @downloadURL https://raw.githubusercontent.com/wflijunnan/Omnibox/main/文采影视.js
-// @indexs 1
 
 /**
  * 文采影视（文采|秒播）—— OmniBox JS 源

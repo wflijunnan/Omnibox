@@ -1,7 +1,6 @@
 // @name 瓜子影视
 // @version 3.3.0
 // @downloadURL https://raw.githubusercontent.com/wflijunnan/Omnibox/main/瓜子影视.js
-// @indexs 1
 
 /**
  * 瓜子影视（瓜子|秒播）—— OmniBox JS 源

@@ -1,7 +1,6 @@
 // @name 下饭影视
 // @version 1.0.0
 // @downloadURL https://raw.githubusercontent.com/wflijunnan/Omnibox/main/下饭影视.js
-// @indexs 1
 
 /**
  * 下饭影视（下饭|秒播）—— OmniBox JS 源

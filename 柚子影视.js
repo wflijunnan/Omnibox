@@ -1,7 +1,6 @@
 // @name 柚子影视
 // @version 1.0.0
 // @downloadURL https://raw.githubusercontent.com/wflijunnan/Omnibox/main/柚子影视.js
-// @indexs 1
 
 /**
  * 柚子影视（柚子|秒播）—— OmniBox JS 源

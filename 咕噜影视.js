@@ -1,7 +1,6 @@
 // @name 咕噜影视
 // @version 1.0.0
 // @downloadURL https://raw.githubusercontent.com/wflijunnan/Omnibox/main/咕噜影视.js
-// @indexs 1
 
 /**
  * 咕噜影视（咕噜|秒播）—— OmniBox JS 源

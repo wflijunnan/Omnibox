@@ -1,7 +1,6 @@
 // @name 师兄影视
 // @version 1.0.0
 // @downloadURL https://raw.githubusercontent.com/wflijunnan/Omnibox/main/师兄影视.js
-// @indexs 1
 
 /**
  * 师兄影视（师兄|秒播）—— OmniBox JS 源
