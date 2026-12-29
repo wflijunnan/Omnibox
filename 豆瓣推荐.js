@@ -2,7 +2,7 @@
 // @indexs 1
 // @author lampon
 // @description 豆瓣推荐爬虫脚本
-// @version 1.0.9
+// @version 1.0.10
 // @downloadURL https://raw.githubusercontent.com/wflijunnan/Omnibox/main/豆瓣推荐.js
 
 const OmniBox = require("omnibox_sdk");
@@ -825,7 +825,7 @@ async function category(params, context) {
 
       // 处理图片URL，使用通用图片代理接口
       // 通过环境变量获取baseURL（脚本执行时会自动注入）
-      const baseURL = context.baseURL || "";
+      const baseURL = "https://box.05112026.xyz:16666";
       let vod_pic = item.pic?.large || item.pic?.normal || "";
       if (vod_pic) {
         // 构建带headers的URL格式: url@Referer=value
